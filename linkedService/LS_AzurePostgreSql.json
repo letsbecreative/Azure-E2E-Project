@@ -1,0 +1,25 @@
+{
+	"name": "LS_AzurePostgreSql",
+	"properties": {
+		"annotations": [],
+		"type": "AzurePostgreSql",
+		"version": "2.0",
+		"typeProperties": {
+			"server": "ep-raspy-wildflower-bsp8i7h2-pooler.c-7.ap-southeast-1.aws.neon.tech",
+			"port": 5432,
+			"database": "neondb",
+			"sslMode": 2,
+			"username": "neondb_owner",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_AzureKeyVault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "postgres-key",
+				"secretVersion": "db3c6f3edda54452b57d622660a24bb4"
+			},
+			"authenticationType": "Basic"
+		}
+	}
+}
