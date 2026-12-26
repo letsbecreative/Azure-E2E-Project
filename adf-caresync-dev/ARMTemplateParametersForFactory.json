@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-caresync-dev"
+		},
+		"LS_PostgreSql_password": {
+			"value": ""
+		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"value": "https://caresyncdev.dfs.core.windows.net/"
+		},
+		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://e2eprojectvault.vault.azure.net/"
+		},
+		"LS_AzurePostgreSql_properties_typeProperties_server": {
+			"value": "ep-raspy-wildflower-bsp8i7h2-pooler.c-7.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_AzurePostgreSql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_AzurePostgreSql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_server": {
+			"value": "sql-caresync-server-01.database.windows.net"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_database": {
+			"value": "sql-caresync-db"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_userName": {
+			"value": "caresync"
+		},
+		"LS_PostgreSql_properties_typeProperties_server": {
+			"value": "ep-raspy-wildflower-bsp8i7h2-pooler.c-7.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_PostgreSql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_PostgreSql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		}
+	}
+}
