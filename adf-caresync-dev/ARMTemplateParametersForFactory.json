@@ -11,6 +11,9 @@
 		"LS_ADLS_properties_typeProperties_url": {
 			"value": "https://caresyncdev.dfs.core.windows.net/"
 		},
+		"LS_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1227-065433-xyy7ktp7"
+		},
 		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
 			"value": "https://e2eprojectvault.vault.azure.net/"
 		},

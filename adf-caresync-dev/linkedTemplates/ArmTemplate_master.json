@@ -15,6 +15,10 @@
 			"type": "string",
 			"defaultValue": "https://caresyncdev.dfs.core.windows.net/"
 		},
+		"LS_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"type": "string",
+			"defaultValue": "1227-065433-xyy7ktp7"
+		},
 		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
 			"type": "string",
 			"defaultValue": "https://e2eprojectvault.vault.azure.net/"
@@ -99,6 +103,9 @@
 					},
 					"LS_PostgreSql_properties_typeProperties_username": {
 						"value": "[parameters('LS_PostgreSql_properties_typeProperties_username')]"
+					},
+					"LS_AzureDatabricks_properties_typeProperties_existingClusterId": {
+						"value": "[parameters('LS_AzureDatabricks_properties_typeProperties_existingClusterId')]"
 					},
 					"LS_AzurePostgreSql_properties_typeProperties_server": {
 						"value": "[parameters('LS_AzurePostgreSql_properties_typeProperties_server')]"
