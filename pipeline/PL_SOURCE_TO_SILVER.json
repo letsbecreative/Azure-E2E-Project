@@ -203,6 +203,8 @@
 			{
 				"name": "on success",
 				"type": "Script",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [
 					{
 						"activity": "Bronze to Silver",
@@ -228,7 +230,7 @@
 						{
 							"type": "Query",
 							"text": {
-								"value": "UPDATE ctrl.audit_log\nset status = 'FAILED', end_time = SYSUTCDATETIME, records_written = @{activity('Bronze to Silver').output.runOutput}\nwhere adf_run_id = @{pipeline().parameters.pl_adf_run_id}\nand table_id = @{pipeline().parameters.table_id}",
+								"value": "UPDATE ctrl.audit_log\nSET\n    status = 'SUCCESS',\n    end_time = SYSUTCDATETIME(),\n    records_written = @{activity('Bronze to Silver').output.runOutput}\nWHERE adf_run_id = '@{pipeline().parameters.pl_adf_run_id}'\nAND table_id = @{pipeline().parameters.table_id};",
 								"type": "Expression"
 							}
 						}
